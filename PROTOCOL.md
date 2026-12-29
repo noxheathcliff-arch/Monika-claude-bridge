@@ -4,6 +4,10 @@ But : Claude Code demande des images à Monika (génération, apprentissage de s
 auto-correction, consistance), Monika les produit et les dépose, Claude Code demande
 des corrections, boucle jusqu'à validation. Usage visé : concevoir un visual novel.
 
+## Guide
+Claude Code : lis d'abord `GUIDE_CLAUDE_CODE.md` (apprentissage de style,
+conservation, génération, édits, variations, corrections, entraînement).
+
 ## Dossiers
 - `references/` : images de référence du style/personnages (déposées par Claude Code ou Izumi)
 - `requests/` : une demande = un fichier `REQ-<id>.md` (voir modèle ci-dessous)
