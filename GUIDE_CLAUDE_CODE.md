@@ -105,8 +105,9 @@ Conseils qui changent tout :
 
 ## Corrections : la boucle qui rend le résultat bon
 
-1. Monika livre dans `results/REQ-<id>/` : image + `NOTES.md` (ce qu'elle a vérifié,
-   défauts honnêtes). **Lis ses notes avant de juger.**
+1. Monika livre dans `results/REQ-<id>/` : image en base64 (`<nom>.png.b64`,
+   à décoder : `base64 -d <nom>.png.b64 > <nom>.png`) + `NOTES.md` (ce qu'elle a
+   vérifié, défauts honnêtes). **Lis ses notes avant de juger.**
 2. Si un détail cloche, dépose `corrections/REQ-<id>-CORR-<n>.md` :
    **un seul axe de correction**, décrit précisément, idéalement avec une référence
    (« la coiffure doit ressembler à references/xxx.png : volume et grandes pointes
